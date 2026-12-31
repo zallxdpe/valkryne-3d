@@ -1,0 +1,13 @@
+# Gradle / Android Studio
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk.idsig
+# Jangan abaikan APK rilis di folder apk/
+!apk/*.apk
